@@ -26,6 +26,8 @@ Appen dekker ikke nødvendigvis hele pensum i et emne. Emneplan og forelesninger
 - Appen installeres fra nettleseren og virker uten nett etter første gangs åpning.
 - Fremdriften lagres bare på din egen enhet. Det kreves ingen konto.
 
+**Nødvendig utstyr**: i teorien ingen, appen inneholder notatmuligheter, men skrivebok og penn kan være av stor nytte.
+
 ## Installer
 
 Adresse: **https://roscins.github.io/matteverset/**
